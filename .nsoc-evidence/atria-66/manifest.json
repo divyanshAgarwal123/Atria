@@ -1,0 +1,45 @@
+{
+  "sourceHead": "bdd52e5ca3974e84aed73d9107d0083bad708eda",
+  "upstreamBase": "0978dfebc14ad606c8b00f5cae10cb1e76b63d82",
+  "sourceBlobs": {
+    "src/pages/Foundations.jsx": "b6c1d7bc0af379f88911ec567cf7d3d1dabf67be",
+    "tests/foundationExports.test.jsx": "8d4bc8a5273b95c0e975508738b3684726ce990d"
+  },
+  "commands": [
+    "npm ci",
+    "npm run validate:contributions",
+    "npm test",
+    "npm run build"
+  ],
+  "unitTestsPassed": 96,
+  "browserAcceptance": {
+    "browsers": [
+      "Chromium"
+    ],
+    "runtimes": [
+      "development",
+      "production preview"
+    ],
+    "widths": [
+      1440,
+      390
+    ],
+    "scenarios": [
+      "typography validation and reset",
+      "unique CSS names for palette edits",
+      "keyboard remove and focus",
+      "copy and download CSS",
+      "persistence after reload"
+    ]
+  },
+  "screenshots": {
+    "palette-after-1440.png": "f0ec05ca4f7bf007696acf62325e6bfe4e875c0a648a6853ef8ecd11f2eb6590",
+    "palette-after-390.png": "dd9cda3d7b23f79d0abca08d2d2ae1df8fef9bc6828e65bda308f45bf28a45e9",
+    "palette-before-1440.png": "c007b4dcc35443508e40f1021790062395baeab54bf6ca0d7eb5871fabc5cecd",
+    "palette-before-390.png": "a0c8f7eca2c603e8f3213e885ee68d217966831b0f9c64a1d8ef11408fa8ebaa",
+    "typography-after-1440.png": "e0617ca48eadeab72251ac79737a6e56fb9e2bf7f4c92de6fdfe37dfcc32484c",
+    "typography-after-390.png": "392b45460d5bc592faafe2fbfabc22f7215e61a3d58ecc6d427f391ca450bcc4",
+    "typography-before-1440.png": "41933afef67de16ebba1de0ebaea6a451bac96c8a7327aeb36c1bbd98ad3a4fd",
+    "typography-before-390.png": "5184ac808b3c5d743a3cc051a56544b1dac21987e10913a5ebafe6bee9606f7d"
+  }
+}
